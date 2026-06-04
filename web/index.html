@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Empresa App</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Sistema de Empleados</h1>
+        <a href="EmployeeServlet">Ver Lista de Empleados</a>
+
+        <h2>Agregar Empleado</h2>
+        <form action="EmployeeServlet" method="POST">
+            Nombre: <input name="nombre" type="text"> <br><br>
+            Departamento:
+            <select name="departamento">
+                <option value="Tecnologías">Tecnología</option>
+                <option value="Recursos Humanos">Recursos Humanos</option>
+                <option value="Finanzas">Finanzas</option>
+                <option value="Marketing">Marketing</option>
+            </select>
+            <br><br>
+            <button type="submit">Agregar</button>
+        </form>
+    </body>
+</html>
